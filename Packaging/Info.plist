@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Sauvilo</string>
+	<key>CFBundleExecutable</key>
+	<string>Sauvilo</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.sauvilo.backup</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+		<string>fr</string>
+	</array>
+	<key>CFBundleName</key>
+	<string>Sauvilo</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.8</string>
+	<key>CFBundleVersion</key>
+	<string>14</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>15.0</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Sauvilo reads Calendar, Notes and Mail to export the selected data and available attachments for backup. It does not modify or send them.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Sauvilo reads your calendar events to export them for backup when Calendars is enabled.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Sauvilo exports your calendar events for backup.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>Sauvilo exports your contacts for backup when Contacts is enabled.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Sauvilo reads the photos and videos you choose and copies them to your backup destination.</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>Sauvilo reads the selected reminder lists, including completed reminders, to export them for backup.</string>
+	<key>NSRemindersUsageDescription</key>
+	<string>Sauvilo reads the selected reminder lists, including completed reminders, to export them for backup.</string>
+</dict>
+</plist>

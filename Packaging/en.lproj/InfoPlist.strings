@@ -1,0 +1,8 @@
+"NSPhotoLibraryUsageDescription" = "Sauvilo reads the selected photos and videos to copy them to your backup destination.";
+"NSContactsUsageDescription" = "Sauvilo exports your contacts when this source is enabled.";
+"NSCalendarsFullAccessUsageDescription" = "Sauvilo reads your events to export them when the Calendars source is enabled.";
+"NSCalendarsUsageDescription" = "Sauvilo exports your calendar events for backup.";
+
+"NSAppleEventsUsageDescription" = "Sauvilo reads Calendar, Notes and Mail to export the selected data and available attachments for backup. It does not modify or send them.";
+"NSRemindersFullAccessUsageDescription" = "Sauvilo reads the selected reminder lists, including completed reminders, to export them for backup.";
+"NSRemindersUsageDescription" = "Sauvilo reads the selected reminder lists, including completed reminders, to export them for backup.";
