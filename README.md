@@ -2,6 +2,10 @@
 
 Application macOS de sauvegarde et de restauration, en français et en anglais, à partir de macOS 15. La langue se change dans **Réglages**. Sauvilo suit les couleurs et l’apparence du système et active Liquid Glass avec un compilateur et un SDK compatibles. Les panneaux suivent la largeur de la fenêtre et les chemins longs sont abrégés avec leur texte complet au survol.
 
+![Tableau de bord de Sauvilo avec des données de démonstration](docs/screenshot.webp)
+
+*Capture réalisée avec des données de démonstration.*
+
 ## Périmètre et validation
 
 Cette version conserve le **socle 1.0** et ajoute les connecteurs natifs Rappels, Notes et Mail, les signets Safari sur fichier autorisé et des assistants d’export par catégorie. Les connecteurs anticipés et le chiffrement déjà présents restent disponibles, avec les limites précisées ci-dessous. « Implémenté » décrit le code livré ; la compatibilité avec chaque bibliothèque, compte et fournisseur nécessite sa propre vérification.
