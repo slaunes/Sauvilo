@@ -27,8 +27,6 @@ Cette version conserve le **socle 1.0** et ajoute les connecteurs natifs Rappels
 
 **Validation exécutée** : compilation Swift complète avec avertissements traités comme erreurs ; intégration locale couvrant sauvegarde complète, incrémentale et miroir, restauration actuelle/historique/corbeille, dates et MIME, import ancien format, intégrité, chiffrement et corruption, reprise ciblée, politiques de planification ; tests dédiés JSONL local/cloud et corbeille, identité Photos, staging de ressources Photos, calendrier et client S3 sur données synthétiques. Les nouveaux connecteurs Rappels, Notes, Mail et Safari sont couverts par des données synthétiques, la sérialisation et/ou la compilation des scripts ; ces tests ne lisent aucun compte personnel et ne prouvent pas l’exhaustivité d’un compte réel. Ces tests n’authentifient aucun compte Google, NAS ou fournisseur S3 réel.
 
-**Test réel antérieur sur ce Mac, version 1.0.7 : sauvegarde vérifiée (791 éléments Photos, 262 contacts, 105 événements), reprise après arrêt et restauration de sept fichiers contrôlée par empreintes et dates. Voir Rapport-Sauvilo-1.0.7.txt.** Les autorisations Contacts, Photos, Calendrier et Automatisation, ainsi que le contenu effectivement accessible dans iCloud, sont propres à la session macOS et à ses réglages. Le résultat du test réel ne se déduit pas des tests synthétiques.
-
 Restent hors du socle : clé de récupération indépendante, pilotage de Sauvilo par CLI/Raccourcis et préréglages de fournisseurs ; restauration directement dans Photos, photothèque partagée et réapplication garantie des retouches modifiables. iCloud Drive, Google Drive/Gmail et chiffrement sont déjà proposés ; leurs accès et leur périmètre sont décrits ci-dessous.
 
 L’UUID Sauvilo est une identité de catalogue. Les identifiants PhotoKit restent des alias, le nom de fichier sert à l’affichage et l’empreinte SHA-256 au contrôle d’intégrité. La correspondance iCloud dépend des données de mapping disponibles et du contexte de compte. En cas d’ambiguïté, l’application signale un échec de correspondance. Une interface de résolution reste à développer.
@@ -137,7 +135,7 @@ Portable local backups contain JSONL, SHA256SUMS and a bilingual recovery guide.
 
 Calendar export preserves exposed series masters, rules and exceptions without an arbitrary global date window. Its report explains unavailable attachments, provider-private properties, unsupported alarms and potentially inaccessible exceptions. Editable Photos adjustments are archived when exposed; faithful reapplication inside Photos is outside this release.
 
-**Validation:** complete Swift typecheck, local backup/restore regression, synthetic Photos identity/staging, ICS, portable-manifest and local S3/SigV4 fixture tests. These do not validate real Google, NAS or S3 accounts. **Earlier real Mac test, version 1.0.7: verified backup (791 Photos items, 262 contacts, 105 calendar events), restart recovery and seven restored files checked by hashes and dates. See Rapport-Sauvilo-1.0.7.txt.**
+**Validation:** complete Swift typecheck, local backup/restore regression, synthetic Photos identity/staging, ICS, portable-manifest and local S3/SigV4 fixture tests. These do not validate real Google, NAS or S3 accounts.
 
 ## Compilation
 
